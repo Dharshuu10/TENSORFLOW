@@ -1,0 +1,416 @@
+{
+    "message": {
+        "code": 200,
+        "title": "OK",
+        "description": ""
+    },
+    "data": {
+        "success": true,
+        "messages": [],
+        "errors": [],
+        "warnings": [],
+        "transactionId": "b0bf61b2-19c2-4990-a579-bb1ef9fc1ea5",
+        "originDestinationResponse": [
+            {
+                "origin": "BRU",
+                "destination": "CNR",
+                "ondSequence": 0,
+                "availableOptions": [
+                    {
+                        "seatAvailable": true,
+                        "selected": false,
+                        "originAirportCode": "BRU",
+                        "destinationAirportCode": "CMN",
+                        "totalDuration": "3:20",
+                        "segments": [
+                            {
+                                "departureDateTime": {
+                                    "local": "2026-03-17T19:35:00",
+                                    "zulu": "2026-03-17T18:35:00"
+                                },
+                                "arrivalDateTime": {
+                                    "local": "2026-03-17T21:55:00",
+                                    "zulu": "2026-03-17T21:55:00"
+                                },
+                                "departureTerminal": "Terminal B",
+                                "arrivalTerminal": "Terminal 2",
+                                "carrierCode": "3O",
+                                "journeyType": "INTERNATIONAL",
+                                "duration": "03:20",
+                                "travelMode": "FLIGHT",
+                                "filghtDesignator": "3O112",
+                                "durationInMinutes": "200",
+                                "equipmentModelNumber": "A320-174",
+                                "equipmentModelInfo": "Airbus A320",
+                                "flightSegmentRPH": "2",
+                                "segmentCode": "BRU/CMN",
+                                "originCountryCode": "BE",
+                                "description": "Operated by Air Arabia",
+                                "imageUrl": "/-/media/Project/Air-Arabia/Air-Arabia/Icons/aa_airline_logo.png?h=86&w=104&hash=0F2362DB61623AD051855DB343A263D1"
+                            }
+                        ],
+                        "availableFareClasses": [
+                            {
+                                "fareClassCode": "Y_D",
+                                "availableSeats": -1,
+                                "price": 943.064,
+                                "selected": false,
+                                "visibleChannels": [
+                                    null
+                                ],
+                                "description": "Basic",
+                                "soldOut": false
+                            }
+                        ]
+                    },
+                    {
+                        "seatAvailable": true,
+                        "selected": false,
+                        "originAirportCode": "BRU",
+                        "destinationAirportCode": "CMN",
+                        "totalDuration": "3:20",
+                        "segments": [
+                            {
+                                "departureDateTime": {
+                                    "local": "2026-03-19T11:30:00",
+                                    "zulu": "2026-03-19T10:30:00"
+                                },
+                                "arrivalDateTime": {
+                                    "local": "2026-03-19T13:50:00",
+                                    "zulu": "2026-03-19T13:50:00"
+                                },
+                                "departureTerminal": "Terminal B",
+                                "arrivalTerminal": "Terminal 2",
+                                "carrierCode": "3O",
+                                "journeyType": "INTERNATIONAL",
+                                "duration": "03:20",
+                                "travelMode": "FLIGHT",
+                                "filghtDesignator": "3O112",
+                                "durationInMinutes": "200",
+                                "equipmentModelNumber": "A320-174",
+                                "equipmentModelInfo": "Airbus A320",
+                                "flightSegmentRPH": "3",
+                                "segmentCode": "BRU/CMN",
+                                "originCountryCode": "BE",
+                                "description": "Operated by Air Arabia",
+                                "imageUrl": "/-/media/Project/Air-Arabia/Air-Arabia/Icons/aa_airline_logo.png?h=86&w=104&hash=0F2362DB61623AD051855DB343A263D1"
+                            }
+                        ],
+                        "availableFareClasses": [
+                            {
+                                "fareClassCode": "Y_D",
+                                "availableSeats": -1,
+                                "price": 1082.064,
+                                "selected": false,
+                                "visibleChannels": [
+                                    null
+                                ],
+                                "description": "Basic",
+                                "soldOut": false
+                            }
+                        ]
+                    },
+                    {
+                        "seatAvailable": true,
+                        "selected": true,
+                        "originAirportCode": "BRU",
+                        "destinationAirportCode": "RBA",
+                        "totalDuration": "3:10",
+                        "segments": [
+                            {
+                                "departureDateTime": {
+                                    "local": "2026-03-20T20:05:00",
+                                    "zulu": "2026-03-20T19:05:00"
+                                },
+                                "arrivalDateTime": {
+                                    "local": "2026-03-20T22:15:00",
+                                    "zulu": "2026-03-20T22:15:00"
+                                },
+                                "departureTerminal": "Terminal B",
+                                "arrivalTerminal": "Terminal 1",
+                                "carrierCode": "3O",
+                                "journeyType": "INTERNATIONAL",
+                                "duration": "03:10",
+                                "travelMode": "FLIGHT",
+                                "filghtDesignator": "3O136",
+                                "durationInMinutes": "190",
+                                "equipmentModelNumber": "A320-174",
+                                "equipmentModelInfo": "Airbus A320",
+                                "flightSegmentRPH": "0",
+                                "segmentCode": "BRU/RBA",
+                                "originCountryCode": "BE",
+                                "description": "Operated by Air Arabia",
+                                "imageUrl": "/-/media/Project/Air-Arabia/Air-Arabia/Icons/aa_airline_logo.png?h=86&w=104&hash=0F2362DB61623AD051855DB343A263D1"
+                            }
+                        ],
+                        "availableFareClasses": [
+                            {
+                                "fareClassCode": "Y_D",
+                                "availableSeats": -1,
+                                "price": 1009.404,
+                                "selected": true,
+                                "visibleChannels": [
+                                    "Public"
+                                ],
+                                "description": "Basic",
+                                "soldOut": false
+                            }
+                        ]
+                    },
+                    {
+                        "seatAvailable": true,
+                        "selected": false,
+                        "originAirportCode": "BRU",
+                        "destinationAirportCode": "CMN",
+                        "totalDuration": "3:20",
+                        "segments": [
+                            {
+                                "departureDateTime": {
+                                    "local": "2026-03-21T19:40:00",
+                                    "zulu": "2026-03-21T18:40:00"
+                                },
+                                "arrivalDateTime": {
+                                    "local": "2026-03-21T22:00:00",
+                                    "zulu": "2026-03-21T22:00:00"
+                                },
+                                "departureTerminal": "Terminal B",
+                                "arrivalTerminal": "Terminal 2",
+                                "carrierCode": "3O",
+                                "journeyType": "INTERNATIONAL",
+                                "duration": "03:20",
+                                "travelMode": "FLIGHT",
+                                "filghtDesignator": "3O112",
+                                "durationInMinutes": "200",
+                                "equipmentModelNumber": "A320-174",
+                                "equipmentModelInfo": "Airbus A320",
+                                "flightSegmentRPH": "4",
+                                "segmentCode": "BRU/CMN",
+                                "originCountryCode": "BE",
+                                "description": "Operated by Air Arabia",
+                                "imageUrl": "/-/media/Project/Air-Arabia/Air-Arabia/Icons/aa_airline_logo.png?h=86&w=104&hash=0F2362DB61623AD051855DB343A263D1"
+                            }
+                        ],
+                        "availableFareClasses": [
+                            {
+                                "fareClassCode": "Y_D",
+                                "availableSeats": -1,
+                                "price": 1201.404,
+                                "selected": false,
+                                "visibleChannels": [
+                                    null
+                                ],
+                                "description": "Basic",
+                                "soldOut": false
+                            }
+                        ]
+                    },
+                    {
+                        "seatAvailable": true,
+                        "selected": false,
+                        "originAirportCode": "BRU",
+                        "destinationAirportCode": "RBA",
+                        "totalDuration": "3:10",
+                        "segments": [
+                            {
+                                "departureDateTime": {
+                                    "local": "2026-03-23T20:15:00",
+                                    "zulu": "2026-03-23T19:15:00"
+                                },
+                                "arrivalDateTime": {
+                                    "local": "2026-03-23T23:25:00",
+                                    "zulu": "2026-03-23T22:25:00"
+                                },
+                                "departureTerminal": "Terminal B",
+                                "arrivalTerminal": "Terminal 1",
+                                "carrierCode": "3O",
+                                "journeyType": "INTERNATIONAL",
+                                "duration": "03:10",
+                                "travelMode": "FLIGHT",
+                                "filghtDesignator": "3O136",
+                                "durationInMinutes": "190",
+                                "equipmentModelNumber": "A320-174",
+                                "equipmentModelInfo": "Airbus A320",
+                                "flightSegmentRPH": "1",
+                                "segmentCode": "BRU/RBA",
+                                "originCountryCode": "BE",
+                                "description": "Operated by Air Arabia",
+                                "imageUrl": "/-/media/Project/Air-Arabia/Air-Arabia/Icons/aa_airline_logo.png?h=86&w=104&hash=0F2362DB61623AD051855DB343A263D1"
+                            }
+                        ],
+                        "availableFareClasses": [
+                            {
+                                "fareClassCode": "Y_D",
+                                "availableSeats": -1,
+                                "price": 982.064,
+                                "selected": false,
+                                "visibleChannels": [
+                                    null
+                                ],
+                                "description": "Basic",
+                                "soldOut": false
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "fareClasses": [
+            {
+                "fareClassCode": "Y_D",
+                "rank": 1,
+                "logicalCabinClass": "Y",
+                "imageUrl": "https://reservationsma.airarabia.com/3O/Y_N_en.png",
+                "description": "Basic",
+                "comment": "Includes flight only, extras are chargeable.",
+                "fareClassType": "DEFAULT",
+                "templateDTO": {
+                    "templateID": 5,
+                    "templateName": "Basic",
+                    "defaultFreeServicesContent": "<ul>\n<li><strong>Flight</strong></li>\n</ul>",
+                    "defaultPaidServicesContent": "<ul>\n<li><strong>Checked Baggage </strong><a href=\"BAGGAGE\">Baggage rates</a></li>\n<li><strong>Meal</strong></li>\n<li><strong>Seat</strong></li>\n<li><strong>Modification</strong></li>\n</ul>",
+                    "translationTemplates": {
+                        "ar": {
+                            "templateID": 5,
+                            "languageCode": "ar",
+                            "freeServicesContent": "<ul>\n<li><strong>الرحلة</strong></li>\n</ul>",
+                            "paidServicesContent": "<ul>\n<li><strong><strong>الحقائب&nbsp;<a href=\"BAGGAGE\">أسعار الأمتعة</a></strong></strong></li>\n<li><strong>الوجبات</strong></li>\n<li><strong>المقاعد</strong></li>\n<li><strong>تعديل الحجز</strong></li>\n</ul>"
+                        },
+                        "fr": {
+                            "templateID": 5,
+                            "languageCode": "fr",
+                            "freeServicesContent": "<ul>\n<li><strong>Vol</strong></li>\n</ul>",
+                            "paidServicesContent": "<ul>\n<li><strong>Bagage <a href=\"BAGGAGE\">Tarifs bagage</a></strong></li>\n<li><strong>Repas</strong></li>\n<li><strong>Si&egrave;ge</strong></li>\n<li><strong>Modification</strong></li>\n</ul>"
+                        }
+                    }
+                },
+                "basicDescription": "Basic",
+                "additionalFareFee": 0.0,
+                "soldOut": false
+            }
+        ],
+        "currency": "MAD",
+        "paymentOptions": [
+            "ATTIJARIWAFA",
+            "BMCE",
+            "FATOURATI_CASH",
+            "CANAUX1",
+            "CANAUX1_CANAUX2",
+            "CAM"
+        ],
+        "selectedFlightPricing": {
+            "fareRules": [
+                {
+                    "bookingClass": "E10",
+                    "ondCode": "BRU/RBA",
+                    "comment": "3O Public Oneway Fare Rule",
+                    "ondSequence": 0
+                }
+            ],
+            "total": {
+                "fare": 440.0,
+                "surcharge": 106.15,
+                "tax": 463.28,
+                "price": 1009.43,
+                "discount": {
+                    "amount": 0.0
+                },
+                "paxWise": [
+                    {
+                        "paxType": "AD",
+                        "total": 1009.43,
+                        "fare": 440.0,
+                        "surcharge": 106.15,
+                        "tax": 463.28,
+                        "noOfPax": 1,
+                        "totalFare": 440.0
+                    }
+                ]
+            },
+            "ondOWPricing": [
+                {
+                    "ondSequence": 0,
+                    "totalPrice": 1009.43,
+                    "totalSurcharges": 106.15,
+                    "totalTaxes": 463.28,
+                    "paxWise": [
+                        {
+                            "paxType": "AD",
+                            "total": 1009.43,
+                            "fare": 440.0,
+                            "surcharge": 106.15,
+                            "tax": 463.28,
+                            "noOfPax": 1,
+                            "totalFare": 440.0
+                        }
+                    ]
+                }
+            ],
+            "surcharges": [
+                {
+                    "amount": 3.0,
+                    "applicablePaxTypes": [
+                        "AD"
+                    ],
+                    "carrierCode": "3O",
+                    "surchargeCode": "PRM2"
+                },
+                {
+                    "amount": 49.8,
+                    "applicablePaxTypes": [
+                        "AD"
+                    ],
+                    "carrierCode": "3O",
+                    "surchargeCode": "ADDYQIND2"
+                },
+                {
+                    "amount": 27.35,
+                    "applicablePaxTypes": [
+                        "AD"
+                    ],
+                    "carrierCode": "3O",
+                    "surchargeCode": "3OWKDSURP2"
+                },
+                {
+                    "amount": 26.0,
+                    "applicablePaxTypes": [
+                        "AD"
+                    ],
+                    "carrierCode": "3O",
+                    "surchargeCode": "3OBELGIUM4"
+                }
+            ],
+            "taxes": [
+                {
+                    "amount": 55.25,
+                    "applicablePaxTypes": [
+                        "AD"
+                    ],
+                    "carrierCode": "3O",
+                    "taxCode": "S3"
+                },
+                {
+                    "amount": 391.02,
+                    "applicablePaxTypes": [
+                        "AD"
+                    ],
+                    "carrierCode": "3O",
+                    "taxCode": "BE"
+                },
+                {
+                    "amount": 17.01,
+                    "applicablePaxTypes": [
+                        "AD"
+                    ],
+                    "carrierCode": "3O",
+                    "taxCode": "CO2TXD"
+                }
+            ],
+            "serviceTaxAmountForSegmentFares": 0.0,
+            "serviceTaxAmountForAdminFee": 0.0,
+            "promoInfo": []
+        },
+        "carrierCode": "3O",
+        "sessionId": "de281094~0EB3CF7A4A6C5DB7F4ECBC820DDA513D.de1094",
+        "includeTail": false
+    }
+}
